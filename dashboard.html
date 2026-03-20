@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alerts & Insights Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-page">
+  <div class="dashboard-container">
+    <div class="page-link">
+      <a href="index.html">&larr; Back to map view</a>
+    </div>
+
+    <header>
+      <p class="eyebrow">Environmental command center</p>
+      <h1>Alerts and insights dashboard</h1>
+      <p>Real-time analysis of monitored locations.</p>
+    </header>
+
+    <div id="loading-message">
+      <p>Analyzing all locations... Please wait.</p>
+    </div>
+
+    <main class="dashboard-main">
+      <section class="alerts-section">
+        <h2>Dangerous condition alerts</h2>
+        <div id="dangerous-alerts" class="alerts-grid"></div>
+      </section>
+
+      <section class="alerts-section">
+        <h2>Moderate condition warnings</h2>
+        <div id="moderate-warnings" class="alerts-grid"></div>
+      </section>
+
+      <section class="alerts-section">
+        <h2>Safe condition locations</h2>
+        <div id="safe-areas" class="alerts-grid"></div>
+      </section>
+
+      <section class="insights-section">
+        <h2>Summary and insights</h2>
+        <div id="disaster-prone-areas" class="insight-card">
+          <h3>Disaster-prone areas</h3>
+          <p>Locations consistently showing moderate or dangerous readings.</p>
+          <ul id="prone-locations-list"></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="dashboard.js"></script>
+</body>
+</html>
